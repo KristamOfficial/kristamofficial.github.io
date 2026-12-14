@@ -1,7 +1,7 @@
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>Edit Kristam</title>
+	<title>Edit Kristam</title>
 </head>
 <body>
 	<h1>Kristam's Hideout</h1>
